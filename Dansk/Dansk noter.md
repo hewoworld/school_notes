@@ -137,6 +137,33 @@ Billeder kan fange læserens opmærksomhed, og har altid en billedtekst, som kor
 Jo højere oppe tingene er i en avisartikel, jo mere vigtigt er det. 
 
 
+## Lyrik og digte
+[[Dansk Lyrik.canvas]]
+2 typer: [[#Episk]] og [[#Lyrisk]]
+Digte kan være både og på samme tid, men de er ofte lyriske
+Digte ser altid ud på én specifik måde:
+
+### Episk
+En historie bliver fortalt/der er en handling
+### Lyrisk
+Det fortæller stemninger og indre følelser.
+### Rimedigte
+**Eksempel:**
+```
+Roser er røde, violer er blå, jordbær er søde, og du er ligeså
+``` 
+
+### Knækprosa
+En normal skønlitterær tekst, der er "knækket"
+**Eksempel:**
+Sommerfugl af Ataf
+### Lyriske jeg
+Nogle gange kan digteforfattere skrive som en anden person en end selv, og andre gange kan de skrive som nogle, der har oplevet noget, der minder om hvad de selv har oplevet
+**Eksempler:**
+*Barndommens gade* af Tove Ditlevsen, her er det skrevet som om det sted du kommer fra snakker, som ikke er Tove
+*BARNDOM* af Yahya Hassan, her er det skrevet som et lille barn, der bliver slået af sin far, som ikke er Yahya Hassan, men minder meget om Yahya Hassans barndom
+### Strofer og vers
+I lyrik er et verslinje = en linje, og en strofe er et afsnit
 ## Skriftlig fremstilling
 ### Indledning
 Der er 3 gode måder at starte din tekst på:

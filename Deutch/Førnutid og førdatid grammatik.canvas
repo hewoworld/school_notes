@@ -1,23 +1,39 @@
 {
 	"nodes":[
-		{"id":"f75d151eea057dce","x":-420,"y":-340,"width":940,"height":500,"type":"group","label":"Førnutid- og datid"},
-		{"id":"748dfdb5cb07c305","x":-355,"y":-320,"width":80,"height":60,"type":"text","text":"Ich"},
-		{"id":"ad1bf4cac6766014","x":-295,"y":-70,"width":250,"height":60,"type":"text","text":"Hjælpeverbum"},
+		{"id":"f75d151eea057dce","type":"group","x":-420,"y":-340,"width":940,"height":500,"label":"Førnutid- og datid sætning"},
+		{"id":"ddd32ea0333163a4","x":-1440,"y":-290,"width":780,"height":570,"type":"group","label":"Kort tillægsform"},
+		{"id":"748dfdb5cb07c305","type":"text","text":"Ich","x":-355,"y":-320,"width":80,"height":60},
+		{"id":"ad1bf4cac6766014","type":"text","text":"Hjælpeverbum","x":-295,"y":-70,"width":250,"height":60},
 		{"id":"8a6e6ad79c4f4280","type":"text","text":"habe","x":-275,"y":-320,"width":95,"height":60},
 		{"id":"d85357557ab704aa","type":"text","text":"eine neue","x":-180,"y":-320,"width":120,"height":60},
-		{"id":"1133a7f815b08b8c","x":-400,"y":-130,"width":250,"height":60,"type":"text","text":"Grundled"},
+		{"id":"1133a7f815b08b8c","type":"text","text":"Grundled","x":-400,"y":-130,"width":250,"height":60},
 		{"id":"7529c1c79f54099d","type":"text","text":"Jacke","x":-60,"y":-320,"width":120,"height":60},
-		{"id":"8835cf481b739c0e","x":-45,"y":-130,"width":250,"height":60,"type":"text","text":"Genstandsled"},
+		{"id":"8835cf481b739c0e","type":"text","text":"Genstandsled","x":-45,"y":-130,"width":250,"height":60},
+		{"id":"fd74ba22c55a4c3b","type":"text","text":"Udsagnsled","x":-190,"y":-190,"width":250,"height":60},
+		{"id":"be26092bd395f01b","type":"text","text":"**Hovedverbum** i **hovedsætningen** i førnutid- og datid står ==sidst== i sætning i korttillægsform","x":-68,"y":6,"width":248,"height":134},
 		{"id":"b52766e1ebb4f451","type":"text","text":"Gekauft","x":60,"y":-320,"width":120,"height":60},
 		{"id":"069809d55224b7de","type":"text","text":"Hovedverbum","x":80,"y":-220,"width":250,"height":60},
-		{"id":"fd74ba22c55a4c3b","x":-190,"y":-190,"width":250,"height":60,"type":"text","text":"Udsagnsled"},
-		{"id":"be26092bd395f01b","x":-68,"y":6,"width":248,"height":134,"type":"text","text":"**Hovedverbum** i **hovedsætningen** i førnutid- og datid står ==sidst== i sætning i korttillægsform"}
+		{"id":"d33e399a99095d33","x":-1400,"y":-250,"width":75,"height":60,"type":"text","text":"Ge"},
+		{"id":"e94215c4741dc29d","type":"text","text":"`+`","x":-1325,"y":-250,"width":75,"height":60},
+		{"id":"1a30b4a2146982d9","type":"text","text":"(stamme)","x":-1250,"y":-250,"width":130,"height":60},
+		{"id":"40d57d79f201ec6a","type":"text","text":"`+`","x":-1120,"y":-250,"width":50,"height":60},
+		{"id":"b7d2f0489780102a","type":"text","text":"Svagt bøjet","x":-1250,"y":-120,"width":188,"height":60},
+		{"id":"27b2cc874c908d93","type":"text","text":"Stærkt bøjet","x":-1064,"y":-120,"width":188,"height":60},
+		{"id":"da9c8006cfc9876c","x":-1435,"y":-30,"width":365,"height":60,"type":"text","text":"Undtagelse ved sammensatte ord. F.eks:"},
+		{"id":"2144360157cc74e8","x":-1435,"y":30,"width":250,"height":60,"type":"text","text":"`re-pariere`"},
+		{"id":"95c88a73214cbbb3","type":"text","text":"t","x":-1070,"y":-250,"width":50,"height":60},
+		{"id":"c0be6d0514046e22","type":"text","text":"/","x":-1020,"y":-250,"width":50,"height":60},
+		{"id":"7a59539a5a39f521","type":"text","text":"n","x":-970,"y":-250,"width":50,"height":60},
+		{"id":"0fb09d0ef0a2af0d","type":"text","text":"`be-zahlen`","x":-1435,"y":90,"width":250,"height":60},
+		{"id":"cd73fdd8e327c582","type":"text","text":"`er-zahlen`","x":-1435,"y":150,"width":250,"height":60}
 	],
 	"edges":[
 		{"id":"e583fd935a99bfdc","fromNode":"ad1bf4cac6766014","fromSide":"top","toNode":"8a6e6ad79c4f4280","toSide":"bottom"},
 		{"id":"045019693172ad9e","fromNode":"069809d55224b7de","fromSide":"top","toNode":"b52766e1ebb4f451","toSide":"bottom"},
 		{"id":"e55191d47c8af055","fromNode":"8835cf481b739c0e","fromSide":"top","toNode":"7529c1c79f54099d","toSide":"bottom"},
 		{"id":"28b19d68791a29f9","fromNode":"1133a7f815b08b8c","fromSide":"top","toNode":"748dfdb5cb07c305","toSide":"bottom"},
-		{"id":"6370dd57fcb10e87","fromNode":"fd74ba22c55a4c3b","fromSide":"top","toNode":"8a6e6ad79c4f4280","toSide":"bottom"}
+		{"id":"6370dd57fcb10e87","fromNode":"fd74ba22c55a4c3b","fromSide":"top","toNode":"8a6e6ad79c4f4280","toSide":"bottom"},
+		{"id":"0905a8647b4495ae","fromNode":"7a59539a5a39f521","fromSide":"bottom","toNode":"27b2cc874c908d93","toSide":"top"},
+		{"id":"5c42a747dca6e092","fromNode":"95c88a73214cbbb3","fromSide":"bottom","toNode":"b7d2f0489780102a","toSide":"top"}
 	]
 }

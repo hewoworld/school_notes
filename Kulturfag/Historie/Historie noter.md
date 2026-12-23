@@ -42,7 +42,8 @@ Dem, der dømmer folk, der har brudt lovene
 ### 1. verdenskrig
 #### Øst
 - Kommunisme og socialisme
-
+#### War horse
+Hesten bliver trænet af ham der lille dreng i England, så bliver hesten taget i krig, men en eller anden man lover at ridde på den, så bli'r manden skudt af et maskingevær,
 ### 2. verdenskrig
 
 ## Industrialiseringen
